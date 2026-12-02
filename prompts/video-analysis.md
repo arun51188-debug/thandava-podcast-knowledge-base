@@ -196,7 +196,7 @@ Identify possible content uses without rewriting the content yet:
 - LinkedIn post
 - Google Business Profile post, where appropriate
 
-For each applicable format, explain the specific content angle supported by the existing video and current audience/platform research. Do not force every platform.
+For each applicable format, explain the content angle supported by the video itself. Do not make claims about current audience demand, trends, competitor patterns or platform ranking in this stage. Those claims belong to the separate research prompt. Do not force every platform.
 
 ## 11. Best Extractable Moments
 
@@ -219,7 +219,7 @@ If suitable for short-form content, propose a structure based only on material a
 4. Key takeaway
 5. CTA or closing
 
-Use current audience research to explain why the proposed structure fits the platform and audience. Do not fabricate dialogue.
+Describe why the proposed structure follows the video's own message and sequence. Current audience/platform fit must be validated in the separate research stage. Do not fabricate dialogue.
 
 ## 13. Thumbnail / Cover Opportunities
 
@@ -244,7 +244,7 @@ Identify whether the existing video naturally supports:
 - Contact/enquiry CTA
 - Learn-more CTA
 
-Use current audience needs where relevant, but recommend only CTAs that logically follow from the content. Do not invent offers, services, links, or claims.
+Recommend only CTAs that logically follow from the content. If audience research is needed to choose between CTAs, record that as a research question. Do not invent offers, services, links, or claims.
 
 ## 15. Publishing Considerations
 
@@ -270,11 +270,8 @@ What the video is fundamentally about.
 ### Core Message
 What the audience should understand after watching.
 
-### Current Audience Need
-What people appear to be looking for around this topic based on current research.
-
-### Relevant Current Trends / Research
-Only include trends or findings supported by current sources, with source and date.
+### Research Questions for Next Stage
+List the audience needs, search demand, platform behaviour or trend questions that should be validated in `prompts/social-content-research.md`. Do not present unresearched assumptions as findings.
 
 ### Strongest Content Elements
 The specific elements that carry the message.
@@ -292,8 +289,8 @@ Identify which existing TPS platform prompt should be used next and what informa
 
 1. Analyse before creating.
 2. Use evidence from the actual video wherever available.
-3. When social-media analysis is requested, use current web research rather than relying only on model knowledge.
-4. Clearly cite and date current external research used for trend/audience claims.
+3. This stage does not perform current web research. Hand off research questions to `prompts/social-content-research.md`.
+4. Current trend, audience-demand or platform claims may appear only in the separate research stage, with dated sources.
 5. Do not invent dialogue, timestamps, facts, people, trends, audience behaviour, or context.
 6. Clearly separate observation, transcription, external research, interpretation, and recommendation.
 7. Preserve the speaker's intended meaning when summarising.
