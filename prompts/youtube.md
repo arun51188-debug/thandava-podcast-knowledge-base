@@ -52,12 +52,16 @@ Verified credentials:
 - Keep text minimal.
 - Thumbnail text and title should complement rather than duplicate each other.
 
-YouTube's own 2025 guidance emphasises video-first thinking, episode-specific thumbnails and the ability of older podcast content to regain discovery through recommendations.
+YouTube's own 2025 guidance provides general video-first and podcast-packaging context. For India-specific strategy, also consult YouTube's 17 February 2026 article on the evolution of Indian podcasting, including podshows, multilingual content and standalone Shorts. Treat these as dated editorial context, not guarantees of reach or ranking. Re-check the source before making current-trend claims.
 
 Source references:
+- https://blog.youtube/creator-and-artist-stories/indian-podcast-trends/
 - https://blog.youtube/creator-and-artist-stories/the-new-rules-of-podcasting/
 - https://blog.youtube/creator-and-artist-stories/the-definitive-guide-to-creating-engaging-podcast-content/
 
 ## Important
 
 Never invent timestamps, guest credentials, claims, statistics or quotes.
+
+
+**Research freshness note (2026-12-02):** The 2025 sources remain background references. The 17 February 2026 India-focused source is the newer regional reference. Any claim about current audience demand or platform performance must still be validated with current, dated research for the specific episode.
